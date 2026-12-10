@@ -1,5 +1,8 @@
 # Golden
 
+> [!WARNING]
+> This repository has been archived and merged into the https://github.com/Azure/mapotf tool.
+
 Golden is a project implemented in Go language. It is a DSL (Domain Specific Language) engine that uses HCL (HashiCorp Configuration Language) as its base, like [`grept`](https://github.com/Azure/grept).
 
 Golden assumes a DSL engine which is composited by Plan phase and Apply phase, just like [Terraform](https://www.terraform.io/).
